@@ -125,16 +125,3 @@ numpy
 gradio
 Pillow
 ```
-
----
-
-## 👤 Author
-
-**NARUT06**
-GitHub: [https://github.com/NARUT06](https://github.com/NARUT06)
-
----
-
-## 📝 Course
-
-Neural Networks Course — MLP Project
